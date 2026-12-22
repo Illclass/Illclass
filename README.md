@@ -47,7 +47,7 @@
 
 `Python` `LangGraph` `PostgreSQL + pgvector` `OCR` `AWS` `GitHub Actions`
 
-👉 [프로젝트 자세히 보기](https://github.com/Illclass/sirens-portfolio)
+👉 [프로젝트 자세히 보기](https://github.com/Illclass/Sirens)
 
 <br>
 
